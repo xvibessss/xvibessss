@@ -9,4 +9,4 @@ Marketing brain, AI hands.
 
 **Where to find me**
 
-[hugo-chapelle.com](https://hugo-chapelle.com) or [LinkedIn](https://www.linkedin.com/in/hugochapelle).
+[hugo-chapelle.com/ai](https://hugo-chapelle.com/ai/) or [LinkedIn](https://www.linkedin.com/in/hugochapelle).
