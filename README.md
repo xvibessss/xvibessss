@@ -5,7 +5,7 @@ Marketing brain, AI hands.
 **What I'm making**
 
 - [Emploia](https://emploia.eu): looking for a job is a job. This does the boring half.
-- [bones](https://github.com/xvibessss/bones): AI agents love skipping steps. This catches them.
+- [backbones](https://github.com/xvibessss/backbones): AI agents love skipping steps. This catches them.
 
 **Where to find me**
 
